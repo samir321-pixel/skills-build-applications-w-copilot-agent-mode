@@ -1,4 +1,5 @@
 import express from 'express';
+// scaffold: ensure backend scaffold present on build-octofit-app branch
 import cors from 'cors';
 import dotenv from 'dotenv';
 import './config/database';

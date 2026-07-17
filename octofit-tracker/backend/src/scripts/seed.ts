@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+// scaffold: seed script present for build-octofit-app
 
 const connectionString = process.env.MONGODB_URI || 'mongodb://localhost:27017/octofit_db';
 
